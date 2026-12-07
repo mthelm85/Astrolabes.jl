@@ -15,7 +15,7 @@ SOFA = "ad3d3fd0-b5f2-51ee-b274-8cdbe62317e2"
 
 [compat]
 AstroAngles = "0.3"
-Clipper = "0.7.0"
+Clipper = "0.7.0, 0.8"
 LinearAlgebra = "1"
 Printf = "1"
 SOFA = "2"
